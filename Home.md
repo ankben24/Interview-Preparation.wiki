@@ -79,3 +79,4 @@ https://www.alexdebrie.com/posts/dynamodb-no-bad-queries/#sql-joins-have-bad-tim
 # Resources 
 https://www.allthingsdistributed.com/2017/10/a-decade-of-dynamo.html
 https://www.alexdebrie.com/posts/dynamodb-no-bad-queries/#sql-joins-have-bad-time-complexity
+https://blog.dbi-services.com/the-myth-of-nosql-vs-rdbms-joins-dont-scale/
