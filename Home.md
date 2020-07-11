@@ -75,3 +75,7 @@ Because of this, DynamoDB imposes a 1MB limit on Query and Scan, the two ‘fetc
 ### Where you might see performance problems with DynamoDB as you scale
 
 https://www.alexdebrie.com/posts/dynamodb-no-bad-queries/#sql-joins-have-bad-time-complexity
+
+# Resources 
+https://www.allthingsdistributed.com/2017/10/a-decade-of-dynamo.html
+https://www.alexdebrie.com/posts/dynamodb-no-bad-queries/#sql-joins-have-bad-time-complexity
